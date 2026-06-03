@@ -1,0 +1,17 @@
+// este archivo define los modelos de la base de datos
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+// modelo de la tabla tareas
+model Tarea {
+  id        Int     @id @default(autoincrement())
+  title     String
+  priority  String
+  completed Boolean @default(false)
+}
